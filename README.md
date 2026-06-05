@@ -1,0 +1,1 @@
+# https-github.com-MicrosoftLearning-mslearn-sql-developer.ja-jp
